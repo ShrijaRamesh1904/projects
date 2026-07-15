@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Address Fix - Lane Correction App</title>
+
+  <!-- Leaflet map library (free, no API key needed) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>📍 Address Fix</h1>
+    <p>Click on the map to mark the correct lane/address</p>
+  </header>
+
+  <main>
+    <div id="map"></div>
+
+    <div id="panel">
+      <h2>Add Correction</h2>
+      <p id="selectedInfo">No location selected yet. Click the map first.</p>
+
+      <label>What the map shows (wrong label)</label>
+      <input id="mapLabel" placeholder="e.g. 1st Lane" />
+
+      <label>Correct label (actual lane/address)</label>
+      <input id="correctLabel" placeholder="e.g. 4th Lane" />
+
+      <label>Landmark (optional)</label>
+      <input id="landmark" placeholder="e.g. Near red temple" />
+
+      <button id="saveBtn">Save Correction</button>
+      <p id="statusMsg"></p>
+
+      <h2>Saved Corrections</h2>
+      <div id="correctionsList">Loading...</div>
+    </div>
+  </main>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Firebase (compat version - works with plain <script> tags, no npm needed) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+  <script src="app.js"></script>
+</body>
+</html>
