@@ -1,0 +1,45 @@
+.calculator{
+    width: 45vw;
+    height: 50vh;
+    border: 1px solid rgb(210, 195, 195);
+    margin: auto;
+    position: relative;
+    top: 100px;
+    display: grid; 
+    gap:5px;
+padding: 20px;
+}
+.calculator>.form-group{
+display: flex;
+justify-content: space-between;
+gap: 5px;
+
+}
+.calculator>.form-group>button{
+    width: 25%;
+ font-size: 20px;
+ border: none;
+ border-radius: 5px;
+}
+.calculator>.form-group>input{
+    width: 100%;
+    font-size: 25px;
+    border: 1px solid gray;
+    text-align: end;
+    outline: none;
+    border-radius: 5px;
+    padding-right: 10px ;
+}
+.frame{
+    background-color: blue;
+    color: aliceblue;
+    font-size: 30px;
+}
+.calculator>.form-group>button:hover{
+    background-color: rgb(206, 199, 199);
+
+}
+.calculator>.form-group>.frame:hover{
+    background-color: rgb(78, 78, 226);
+    
+}
